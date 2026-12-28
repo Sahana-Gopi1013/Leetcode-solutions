@@ -37,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0054-spiral-matrix) |
+## String
+|  |
+| ------- |
+| [0006-zigzag-conversion](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0006-zigzag-conversion) |
 <!---LeetCode Topics End-->

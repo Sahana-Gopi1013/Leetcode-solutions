@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0119-pascals-triangle-ii](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -41,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0006-zigzag-conversion) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0119-pascals-triangle-ii](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 <!---LeetCode Topics End-->

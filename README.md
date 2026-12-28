@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0119-pascals-triangle-ii](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0136-single-number) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Sahana-Gopi1013/Leetcode-solutions/tree/master/0054-spiral-matrix) |
 ## String
 |  |
